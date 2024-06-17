@@ -1,5 +1,7 @@
 ## Supervised Learning
-There are 2 types of Supervised Learning: -Regession -Classification
+There are 2 types of Supervised Learning: 
+* -Regession 
+* -Classification
 
 In Regression, the labels are numeric OR we train the models to predict some numeric values.
 
