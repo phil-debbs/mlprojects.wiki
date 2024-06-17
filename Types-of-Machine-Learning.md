@@ -9,3 +9,4 @@ On the other hand, Classification categorises given data into classes: true/fals
 
 ## Unsupervised Learning
 * Clustering
+Unsupervised learning can be used to identify the labels for a dataset, which can ultimately be used in a supervised machine learning scenario
