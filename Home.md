@@ -1,5 +1,5 @@
 The Machine Learning process consists of 3 main sections:
-## Typical ML Steps
+## Typical ML Process
 * 1. Data Preprocessing
 * 2. Modelling
 * 3. Evaluation
