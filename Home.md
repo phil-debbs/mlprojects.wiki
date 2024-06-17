@@ -1,8 +1,8 @@
 The Machine Learning process consists of 3 main sections:
 
-## 1. Data Preprocessing
-## 2. Modelling
-## 3. Evaluation
+### 1. Data Preprocessing
+### 2. Modelling
+### 3. Evaluation
 
 1. Data Preprocessing involves 
 * Data gathering
